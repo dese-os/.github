@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="DESE OS uygulama ikonu">
+  <rect width="128" height="128" rx="28" fill="#1E4D3B" />
+  <rect x="26" y="26" width="34" height="34" rx="7" fill="#F3EDE2" />
+  <path d="M68 26H68C86.7777 26 102 41.2223 102 60V60H68V26Z" fill="#E8A33D" />
+  <rect x="26" y="68" width="34" height="34" rx="7" fill="#F3EDE2" />
+  <rect x="68" y="68" width="34" height="34" rx="7" fill="#F3EDE2" />
+</svg>
