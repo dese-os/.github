@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square)](https://deseos.cloud)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square)](https://deseos.cloud/demo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square)](https://www.linkedin.com/company/dese-os/)
 [![Contact](https://img.shields.io/badge/info%40deseos.cloud-101B16?style=flat-square)](mailto:info@deseos.cloud)
 
 </div>
@@ -59,5 +60,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or reach us at **info@deseos.cloud**.
 
 <div align="center">
-  <sub>Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://deseos.cloud">deseos.cloud</a></sub>
+  <sub>Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/in/tolgaselvi/">LinkedIn</a> · <a href="https://deseos.cloud">deseos.cloud</a></sub>
 </div>
