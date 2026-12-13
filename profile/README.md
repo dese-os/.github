@@ -1,35 +1,35 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/dese-os-logo.svg" width="88" height="88" alt="DESE OS Logo" />
+<img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/dese-os-logo.svg" width="84" height="84" alt="DESE OS" />
 
 # DESE OS
 
 **AI-Native Multi-Tenant Operations & ERP/CRM Platform**
 
-[![Website](https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square&logo=googlechrome&logoColor=F3EDE2)](https://deseos.cloud)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square&logoColor=101B16)](https://deseos.cloud/demo)
-[![Contact](https://img.shields.io/badge/info%40deseos.cloud-101B16?style=flat-square&logo=maildotru&logoColor=F3EDE2)](mailto:info@deseos.cloud)
+[![Website](https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square)](https://deseos.cloud)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square)](https://deseos.cloud/demo)
+[![Contact](https://img.shields.io/badge/info%40deseos.cloud-101B16?style=flat-square)](mailto:info@deseos.cloud)
 
 </div>
 
 ---
 
-### About DESE OS
+### Overview
 
-**DESE OS** is a multi-tenant, AI-native operating system engineered for field-service, technical contracting, and modern SMEs. It unifies customer operations, finance & e-Invoice workflows, inventory & RFQ management, real-time messaging/voice, and customer portals under a single high-performance architecture.
+**DESE OS** is a multi-tenant, AI-native operating system engineered for field-service, technical contracting, and modern SMEs. It unifies customer operations, finance & e-Invoice workflows, inventory & RFQ management, real-time messaging/voice, and customer portals on a single high-performance architecture.
 
 ```mermaid
 flowchart LR
   subgraph Platform["DESE OS Platform"]
-    Web["Next.js Web Suite\n(Office · Field · Portal · Admin)"]
-    Mobile["Android Field & Voice Client\n(Kotlin)"]
-    Rust["Rust Core Workspace\n(API · Worker · AI Gateway)"]
-    DB["PostgreSQL 17\n(Strict Multi-Tenant RLS)"]
+    Web["Next.js Web Suite<br/>Office · Field · Portal · Admin"]
+    Mobile["Android Field & Voice Client<br/>Kotlin"]
+    Rust["Rust Core Workspace<br/>API · Worker · AI Gateway"]
+    DB["PostgreSQL 17<br/>Strict Multi-Tenant RLS"]
   end
 
   subgraph Autonomy["Agentic Engineering Layer"]
-    Harness["DESE Harness\n(Policy · Budget Shield · MCP)"]
-    Brain["DESE Brain\n(Knowledge · Runbooks · Audits)"]
+    Harness["DESE Harness<br/>Policy · Budget Shield · MCP"]
+    Brain["DESE Brain<br/>Knowledge · Runbooks · Audits"]
   end
 
   Web --> Rust
@@ -56,7 +56,7 @@ flowchart LR
 
 - **Strict Multi-Tenant Isolation:** Row-Level Security (RLS) enforced at the database layer with zero-trust credential hygiene.
 - **Deterministic Verification:** Contract-first OpenAPI schemas, reversible SQL migrations, and automated quality gates.
-- **Security & Privacy:** Core production repositories are maintained privately; inquiries welcome at **info@deseos.cloud**.
+- **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or reach us at **info@deseos.cloud**.
 
 <div align="center">
   <sub>Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://deseos.cloud">deseos.cloud</a></sub>
