@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DESE OS Website & Live Demo
+    url: https://deseos.cloud
+    about: Explore DESE OS platform capabilities and request a guided walkthrough.
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/dese-os/.github/blob/main/SECURITY.md
+    about: Report security issues privately via our responsible disclosure policy.
