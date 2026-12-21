@@ -46,6 +46,14 @@ Validated first inside our own group operations ("Customer Zero") grounded in **
 
 ---
 
+### Roadmap — Department AI Managers *(In Development)*
+
+Building on our live multi-tenant data layer, role isolation, and approval cards, the next core milestone introduces **6 domain AI managers** (**Sales, Finance, Operations & Field, Inventory & Purchasing, Marketing, HR & Support**) feeding a single **60-second executive morning brief** (`+ Wins / - Risks / → Pending Approvals`). Every critical action remains strictly gated by human approval and database-level tenant isolation (RLS).
+
+*Yol Haritası: 6 departman yapay zekâ yöneticisi ve sabah 60 saniyelik patron özeti (tüm kritik kararlar insan onaylı) geliştirme aşamasındadır.*
+
+---
+
 ### Core Architecture
 
 ```mermaid
