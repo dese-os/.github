@@ -4,8 +4,8 @@
 
 # DESE OS
 
-**AI-Native Multi-Tenant Operations & ERP/CRM Platform**  
-*Saha, teknik servis, inşaat ve hizmet KOBİ'leri için uçtan uca yapay zekâ destekli işletim sistemi.*
+**All-in-One AI Business Operating System — CRM · ERP · Finance · Operations**  
+*Part of **DESE Technology Engineering** · İşletmenin tüm süreçlerini tek çekirdekte birleştiren işletim sistemi.*
 
 [![Website](https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square)](https://deseos.cloud)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square)](https://app.deseos.cloud/demo?rol=ofis)
@@ -16,29 +16,42 @@
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/github-banner-1280x640.png" width="100%" alt="DESE OS — All-in-One AI Business Operating System" />
+</p>
+
 ### Vision & Mission
 
-- **Mission:** Unify fragmented field and office workflows—CRM, quoting, price-masked mobile field operations, customer portals, e-invoicing, and 24/7 AI communication—inside a single, secure, database-isolated platform.
-- **Vision:** Build the unified digital operating backbone and trusted service standard for the physical field-services economy.
-- **Türkçe Özet:** Dağınık Excel tabloları, kaybolan mesajlar ve ayrı programlar arasında bölünen ofis ve saha işlerini; müşteri takibinden teklife, fiyatsız mobil sahadan müşteri portalına ve ön muhasebeye kadar tek, güvenli çekirdekte toplar.
+- **Mission:** Replace disconnected CRM, ERP, accounting, spreadsheet, messaging, and field tools with a single, secure, database-isolated platform covering the entire business lifecycle—from first lead to quote, e-invoice, inventory, payment, customer portal, and delivery.
+- **Vision:** Build the unified digital operating backbone for modern service, contracting, and technical enterprises.
+- **Türkçe Özet:** DESE OS yalnız bir saha programı değildir; **CRM, ERP, finans/ön muhasebe, e-fatura, stok/satın alma, teklif, çok kanallı iletişim (WhatsApp/telefon/e-posta), müşteri portalı, proje/saha operasyonu ve 7/24 yapay zekâ asistanlarını** tek güvenli çekirdekte birleştiren tam kapsamlı işletme işletim sistemidir.
 
 ---
 
-### Real-World Validation ("Customer Zero")
+### Brand Group — DESE Technology Engineering
 
-Before opening to multi-tenant commercial use, **DESE OS** was engineered and validated live with its first tenant, **Poolfab** (*DESE Havuz* — our official engineering and pool brand), grounded in **18 years of field-service and commercial leadership**. Today, the platform operates in live multi-tenant production across separate sectors with strict database-level tenant isolation.
+**DESE OS** is the latest brand launched under **DESE Technology Engineering**, alongside our established engineering and industrial brands:
+
+| Brand | Focus |
+| --- | --- |
+| **DESE Havuz** | Flagship pool & water engineering brand *(with **Poolfab** as one of its web platforms — [poolfab.com.tr](https://poolfab.com.tr))* |
+| **DESE Teknik** | Technical engineering & maintenance operations |
+| **DESE Ozon** | Ozone & water treatment technologies |
+| **DESE OS** | **All-in-one multi-tenant AI Business OS** — CRM, ERP, finance, inventory, omnichannel AI, portal & field operations ([deseos.cloud](https://deseos.cloud)) |
+
+Validated first inside our own group operations ("Customer Zero") grounded in **18 years of field and commercial leadership**, DESE OS now runs in live multi-tenant production across separate sectors with strict database-level isolation.
 
 > **Advisory:** **M. Tahir Ertüzün** — *Chief CRM & Enterprise Strategy Advisor* (Deutsche Schule Istanbul & METU; former Regional Manager at Philips Netherlands, EVP at Telsim, CEO/GM at Rumeli Telekom).
 
 ---
 
-### Platform Ecosystem & Recent Milestones
+### Platform Capabilities & Recent Milestones
 
-- **Multi-Tenant Onboarding Center:** Self-serve tenant provisioning and guided 15-minute setup flow.
-- **Simplified 9-Column Workspace:** Streamlined office navigation, vertical settings center, and Turkish/English UX parity.
-- **Price-Masked Field Mobile Suite:** Companion Android apps for field teams and real-time voice operations, keeping office margins and supplier costs isolated from field views.
-- **360° Security & Isolation Verification:** Strict PostgreSQL 17 Row-Level Security (RLS) verified across tenants and personal-line isolation policies.
-- **Global Startup Ecosystem Backing:** Selected for multiple global cloud, real-time voice, observability, search, and AI startup programs supporting production reliability and scale.
+- **Unified CRM + ERP + Finance:** Lead-to-cash pipeline, quoting, contracts, e-invoicing, receivables/payables, inventory & RFQ workflows in one workspace.
+- **Omnichannel AI Communication:** WhatsApp, voice/SIP, and email routing with 24/7 AI assistants and complete customer history.
+- **Customer Portal & Role-Isolated Field Suite:** Transparent portals for clients and price-masked mobile apps for field teams—keeping margins and costs strictly in the office.
+- **Multi-Tenant Onboarding Center:** Guided 15-minute setup for new businesses with strict PostgreSQL 17 Row-Level Security (RLS).
+- **Global Startup Ecosystem Backing:** Selected for global cloud, real-time voice, observability, search, and AI startup programs supporting production reliability and scale.
 
 ---
 
@@ -46,10 +59,10 @@ Before opening to multi-tenant commercial use, **DESE OS** was engineered and va
 
 ```mermaid
 flowchart LR
-  subgraph Platform["DESE OS Platform"]
-    Web["Next.js Web Suite<br/>Office · Field · Portal · Admin"]
-    Mobile["Android Field & Voice Apps<br/>Kotlin"]
-    Rust["Rust Core Workspace<br/>API · Worker · AI Gateway"]
+  subgraph Platform["DESE OS Platform (All-in-One Business OS)"]
+    Web["Next.js Web Suite<br/>CRM · ERP · Finance · Field · Portal · Admin"]
+    Mobile["Android Mobile & Voice Apps<br/>Kotlin"]
+    Rust["Rust Core Workspace<br/>API · Worker · AI & Comms Gateway"]
     DB["PostgreSQL 17<br/>Strict Multi-Tenant RLS"]
   end
 
@@ -67,9 +80,9 @@ flowchart LR
 
 | Layer | Responsibility | Stack |
 | --- | --- | --- |
-| **DESE OS Platform** | Multi-tenant SaaS core — CRM, field service, finance/e-Invoice, stock & RFQ, customer portal | Rust, SQLx, PostgreSQL 17 (RLS), Next.js, TypeScript |
+| **DESE OS Platform** | Full multi-tenant SaaS core — CRM, ERP, finance/e-Invoice, inventory & RFQ, omnichannel comms, customer portal, field ops | Rust, SQLx, PostgreSQL 17 (RLS), Next.js, TypeScript |
 | **DESE Harness** | Deterministic policy & budget shield, multi-provider AI orchestration, MCP runtime | Rust, TypeScript, MCP |
-| **DESE Field Mobile** | Companion mobile apps & real-time voice interface for field technicians | Kotlin, Android SDK |
+| **DESE Mobile Suite** | Companion Android apps & real-time voice interface | Kotlin, Android SDK |
 | **DESE Brain** | Institutional memory graph, architectural decisions, runbooks & verification trails | Local-First Knowledge Engine |
 
 ---
@@ -81,5 +94,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or email **info@deseos.cloud** (`[SECURITY]`).
 
 <div align="center">
-  <sub>Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/in/tolgaselvi/">LinkedIn</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
+  <sub>DESE Technology Engineering · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/in/tolgaselvi/">LinkedIn</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
 </div>
