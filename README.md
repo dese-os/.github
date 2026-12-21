@@ -16,5 +16,5 @@ This repository contains the organization-wide profile, governance policies, and
 ## Links
 
 - **Website:** [deseos.cloud](https://deseos.cloud)
-- **Live Demo:** [deseos.cloud/demo](https://deseos.cloud/demo)
-- **Contact:** `info@deseos.cloud`
+- **Live Demo:** [deseos.cloud/demo](https://app.deseos.cloud/demo?rol=ofis)
+- **Contact:** `merhaba@deseos.cloud`

@@ -1,24 +1,15 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/dese-os-logo.svg" width="84" height="84" alt="DESE OS" />
-
-# DESE OS
-
-**All-in-One AI Business Operating System — CRM · ERP · Finance · Operations**  
-*Part of **DESE Technology Engineering** · İşletmenin tüm süreçlerini tek çekirdekte birleştiren işletim sistemi.*
-
-[![Website](https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square)](https://deseos.cloud)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square)](https://app.deseos.cloud/demo?rol=ofis)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square)](https://www.linkedin.com/company/dese-os/)
-[![Contact](https://img.shields.io/badge/merhaba%40deseos.cloud-101B16?style=flat-square)](mailto:merhaba@deseos.cloud)
-
-</div>
-
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/github-hero-1280x420.png" width="100%" alt="DESE OS — All-in-One AI Business Operating System (DESE Technology Engineering)" />
+</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/github-banner-1280x640.png" width="100%" alt="DESE OS — All-in-One AI Business Operating System" />
+  <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square" alt="Website" /></a>
+  <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://www.linkedin.com/company/dese-os/"><img src="https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:merhaba@deseos.cloud"><img src="https://img.shields.io/badge/merhaba%40deseos.cloud-101B16?style=flat-square" alt="Contact" /></a>
 </p>
+
+---
 
 ### Vision & Mission
 
