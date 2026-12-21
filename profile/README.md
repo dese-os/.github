@@ -6,6 +6,10 @@
   <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square" alt="Website" /></a>
   <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square" alt="Live Demo" /></a>
   <a href="https://www.linkedin.com/company/dese-os/"><img src="https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@deseoscloud"><img src="https://img.shields.io/badge/YouTube-%40deseoscloud-FF0000?style=flat-square" alt="YouTube" /></a>
+  <a href="https://x.com/deseoscloud"><img src="https://img.shields.io/badge/X-%40deseoscloud-000000?style=flat-square" alt="X" /></a>
+  <a href="https://www.facebook.com/profile.php?id=61598077972237"><img src="https://img.shields.io/badge/Facebook-DESE%20OS-1877F2?style=flat-square" alt="Facebook" /></a>
+  <a href="https://www.crunchbase.com/organization/dese-os"><img src="https://img.shields.io/badge/Crunchbase-DESE%20OS-0288D1?style=flat-square" alt="Crunchbase" /></a>
   <a href="mailto:merhaba@deseos.cloud"><img src="https://img.shields.io/badge/merhaba%40deseos.cloud-101B16?style=flat-square" alt="Contact" /></a>
 </p>
 
@@ -46,11 +50,11 @@ Validated first inside our own group operations ("Customer Zero") grounded in **
 
 ---
 
-### Roadmap — Department AI Managers *(In Development)*
+### Live — Department AI Managers & Executive Briefing
 
-Building on our live multi-tenant data layer, role isolation, and approval cards, the next core milestone introduces **6 domain AI managers** (**Sales, Finance, Operations & Field, Inventory & Purchasing, Marketing, HR & Support**) feeding a single **60-second executive morning brief** (`+ Wins / - Risks / → Pending Approvals`). Every critical action remains strictly gated by human approval and database-level tenant isolation (RLS).
+Built on our live multi-tenant data layer, role isolation, and approval cards, **6 domain AI managers** (**Sales, Finance, Operations & Field, Inventory & Purchasing, Marketing, HR & Support**) and a single **60-second executive morning brief** (`+ Wins / - Risks / → Pending Approvals`) are **live in production**. Every critical action remains strictly gated by human approval and database-level tenant isolation (RLS).
 
-*Yol Haritası: 6 departman yapay zekâ yöneticisi ve sabah 60 saniyelik patron özeti (tüm kritik kararlar insan onaylı) geliştirme aşamasındadır.*
+*Canlıda: 6 departman yapay zekâ yöneticisi (Satış, Finans, Operasyon & Saha, Stok & Satın Alma, Pazarlama, İK & Destek) ve sabah 60 saniyelik patron özeti — tüm kritik kararlar insan onaylı ve veritabanı izolasyonlu (RLS) olarak canlıdadır.*
 
 ---
 
@@ -106,5 +110,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or email **info@deseos.cloud** (`[SECURITY]`).
 
 <div align="center">
-  <sub>DESE Technology Engineering · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/in/tolgaselvi/">LinkedIn</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
+  <sub>DESE Technology Engineering · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
 </div>
