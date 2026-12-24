@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://dese.com.tr/"><img src="https://img.shields.io/badge/DESE%20Holding-dese.com.tr-121619?style=flat-square" alt="DESE Holding" /></a>
   <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square" alt="Website" /></a>
   <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square" alt="Live Demo" /></a>
   <a href="https://www.linkedin.com/company/dese-os/"><img src="https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square" alt="LinkedIn" /></a>
@@ -23,16 +24,16 @@
 
 ---
 
-### Brand Group — DESE Technology Engineering
+### Brand Group — [DESE Technology Engineering](https://dese.com.tr/)
 
-**DESE OS** is the latest brand launched under **DESE Technology Engineering**, alongside our established engineering and industrial brands:
+**DESE OS** is part of the **[DESE Technology Engineering](https://dese.com.tr/)** group (`dese.com.tr`), uniting four specialized brands:
 
-| Brand | Focus |
-| --- | --- |
-| **DESE Havuz** | Flagship pool & water engineering brand *(with **Poolfab** as one of its web platforms — [poolfab.com.tr](https://poolfab.com.tr))* |
-| **DESE Teknik** | Technical engineering & maintenance operations |
-| **DESE Ozon** | Ozone & water treatment technologies |
-| **DESE OS** | **All-in-one multi-tenant AI Business OS** — CRM, ERP, finance, inventory, omnichannel AI, portal & field operations ([deseos.cloud](https://deseos.cloud)) |
+| # | Brand | Focus |
+| --- | --- | --- |
+| **01** | **DESE OS** | **All-in-one multi-tenant AI Business OS** — CRM, ERP, finance, inventory, omnichannel AI, portal & field operations ([deseos.cloud](https://deseos.cloud)) |
+| **02** | **DESE Teknik®** | Construction, contracting & general contracting *(İnşaat, Taahhüt & Müteahhitlik — [deseteknik.com](https://deseteknik.com))* |
+| **03** | **DESE Havuz®** | Architectural pool engineering & 3D XR *(with **Poolfab** as one of its web platforms — [desehavuz.com](https://desehavuz.com) · [poolfab.com.tr](https://poolfab.com.tr))* |
+| **04** | **DESE Ozon®** | Ozone & water treatment technologies ([desehavuz.com/ozon-sistemleri](https://desehavuz.com/ozon-sistemleri)) |
 
 Validated first inside our own group operations ("Customer Zero") grounded in **18 years of field and commercial leadership**, DESE OS now runs in live multi-tenant production across separate sectors with strict database-level isolation.
 
@@ -110,5 +111,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or email **info@deseos.cloud** (`[SECURITY]`).
 
 <div align="center">
-  <sub>DESE Technology Engineering · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
+  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
 </div>
