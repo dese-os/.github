@@ -6,6 +6,8 @@
   <a href="https://dese.com.tr/"><img src="https://img.shields.io/badge/DESE%20Holding-dese.com.tr-121619?style=flat-square" alt="DESE Holding" /></a>
   <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square" alt="Website" /></a>
   <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.deseos.saha"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20Saha-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS Saha on Google Play" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.deseos.portal"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20Portal-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS Portal on Google Play" /></a>
   <a href="https://www.linkedin.com/company/dese-os/"><img src="https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@deseoscloud"><img src="https://img.shields.io/badge/YouTube-%40deseoscloud-FF0000?style=flat-square" alt="YouTube" /></a>
   <a href="https://x.com/deseoscloud"><img src="https://img.shields.io/badge/X-%40deseoscloud-000000?style=flat-square" alt="X" /></a>
@@ -99,7 +101,7 @@ flowchart LR
 | --- | --- | --- |
 | **DESE OS Platform** | Full multi-tenant SaaS core — CRM, ERP, finance/e-Invoice, inventory & RFQ, omnichannel comms, customer portal, field ops | Rust, SQLx, PostgreSQL 17 (RLS), Next.js, TypeScript |
 | **DESE Harness** | Deterministic policy & budget shield, multi-provider AI orchestration, MCP runtime | Rust, TypeScript, MCP |
-| **DESE Mobile Suite** | Companion Android apps & real-time voice interface | Kotlin, Android SDK |
+| **DESE Mobile Suite** | Official Google Play Android apps ([DESE OS Saha](https://play.google.com/store/apps/details?id=com.deseos.saha) · [DESE OS Client Portal](https://play.google.com/store/apps/details?id=com.deseos.portal) live on Play; DESE OS CRM in final review / Web & PWA live) | Kotlin, Android SDK |
 | **DESE Brain** | Institutional memory graph, architectural decisions, runbooks & verification trails | Local-First Knowledge Engine |
 
 ---
