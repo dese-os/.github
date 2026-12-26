@@ -43,7 +43,7 @@ Validated first inside our own group operations ("Customer Zero") grounded in **
 
 ### Platform Capabilities & Recent Milestones
 
-- **Unified CRM + ERP + Finance:** Lead-to-cash pipeline, quoting, contracts, e-invoicing, receivables/payables, inventory & RFQ workflows in one workspace.
+- **Unified CRM + ERP + Finance:** Lead-to-cash pipeline, **6-step visual automated quoting with live Central Bank FX & customer portal approval**, contracts, e-invoicing, recurring invoices, risk limits, receivables/payables, **multi-tier brand discount & equivalent catalog comparison**, barcode bulk inventory counts, marketplace invoicing/shipping, and dedicated **accountant & dealer portals** in one workspace.
 - **Omnichannel AI Communication:** WhatsApp, voice/SIP, and email routing with 24/7 AI assistants and complete customer history.
 - **Customer Portal & Role-Isolated Field Suite:** Transparent portals for clients and price-masked mobile apps for field teams—keeping margins and costs strictly in the office.
 - **Multi-Tenant Onboarding Center:** Guided 15-minute setup for new businesses with strict PostgreSQL 17 Row-Level Security (RLS).
@@ -111,5 +111,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or email **info@deseos.cloud** (`[SECURITY]`).
 
 <div align="center">
-  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
+  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="tel:+908505322200">0850 532 22 00</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
 </div>
