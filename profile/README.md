@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/github-hero-1280x420.png" width="100%" alt="DESE OS — All-in-One AI Business Operating System (DESE Technology Engineering)" />
+  <img src="https://raw.githubusercontent.com/dese-os/.github/main/assets/github-hero-1280x420.png?v=3" width="100%" alt="DESE OS — All-in-One AI Business Operating System (DESE Technology Engineering)" />
 </p>
 
 <p align="center">
-  <a href="https://dese.com.tr/"><img src="https://img.shields.io/badge/DESE%20Holding-dese.com.tr-121619?style=flat-square" alt="DESE Holding" /></a>
-  <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1E4D3B?style=flat-square" alt="Website" /></a>
-  <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-E8A33D?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://dese.com.tr/"><img src="https://img.shields.io/badge/DESE%20Holding-dese.com.tr-090D16?style=flat-square" alt="DESE Holding" /></a>
+  <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1D4ED8?style=flat-square" alt="Website" /></a>
+  <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=flat-square" alt="Live Demo" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.deseos.saha"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20Saha-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS Saha on Google Play" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.deseos.portal"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20Portal-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS Portal on Google Play" /></a>
   <a href="https://www.linkedin.com/company/dese-os/"><img src="https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square" alt="LinkedIn" /></a>
@@ -13,7 +13,7 @@
   <a href="https://x.com/deseoscloud"><img src="https://img.shields.io/badge/X-%40deseoscloud-000000?style=flat-square" alt="X" /></a>
   <a href="https://www.facebook.com/profile.php?id=61598077972237"><img src="https://img.shields.io/badge/Facebook-DESE%20OS-1877F2?style=flat-square" alt="Facebook" /></a>
   <a href="https://www.crunchbase.com/organization/dese-os"><img src="https://img.shields.io/badge/Crunchbase-DESE%20OS-0288D1?style=flat-square" alt="Crunchbase" /></a>
-  <a href="mailto:merhaba@deseos.cloud"><img src="https://img.shields.io/badge/merhaba%40deseos.cloud-101B16?style=flat-square" alt="Contact" /></a>
+  <a href="mailto:merhaba@deseos.cloud"><img src="https://img.shields.io/badge/merhaba%40deseos.cloud-090D16?style=flat-square" alt="Contact" /></a>
 </p>
 
 ---
