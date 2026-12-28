@@ -6,6 +6,7 @@
   <a href="https://dese.com.tr/"><img src="https://img.shields.io/badge/DESE%20Holding-dese.com.tr-090D16?style=flat-square" alt="DESE Holding" /></a>
   <a href="https://deseos.cloud"><img src="https://img.shields.io/badge/deseos.cloud-1D4ED8?style=flat-square" alt="Website" /></a>
   <a href="https://app.deseos.cloud/demo?rol=ofis"><img src="https://img.shields.io/badge/Live%20Demo-2563EB?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.deseos.crm"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20CRM-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS CRM on Google Play" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.deseos.saha"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20Saha-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS Saha on Google Play" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.deseos.portal"><img src="https://img.shields.io/badge/Google%20Play-DESE%20OS%20Portal-34A853?style=flat-square&logo=google-play&logoColor=white" alt="DESE OS Portal on Google Play" /></a>
   <a href="https://www.linkedin.com/company/dese-os/"><img src="https://img.shields.io/badge/LinkedIn-DESE%20OS-0A66C2?style=flat-square" alt="LinkedIn" /></a>
@@ -13,6 +14,8 @@
   <a href="https://x.com/deseoscloud"><img src="https://img.shields.io/badge/X-%40deseoscloud-000000?style=flat-square" alt="X" /></a>
   <a href="https://www.facebook.com/profile.php?id=61598077972237"><img src="https://img.shields.io/badge/Facebook-DESE%20OS-1877F2?style=flat-square" alt="Facebook" /></a>
   <a href="https://www.crunchbase.com/organization/dese-os"><img src="https://img.shields.io/badge/Crunchbase-DESE%20OS-0288D1?style=flat-square" alt="Crunchbase" /></a>
+  <a href="https://www.producthunt.com/products/dese-os"><img src="https://img.shields.io/badge/Product%20Hunt-DESE%20OS-DA552F?style=flat-square&logo=producthunt&logoColor=white" alt="Product Hunt" /></a>
+  <a href="https://www.g2.com/products/dese-os/reviews"><img src="https://img.shields.io/badge/G2-DESE%20OS-FF492C?style=flat-square&logo=g2&logoColor=white" alt="G2 Reviews" /></a>
   <a href="mailto:merhaba@deseos.cloud"><img src="https://img.shields.io/badge/merhaba%40deseos.cloud-090D16?style=flat-square" alt="Contact" /></a>
 </p>
 
@@ -113,5 +116,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or email **info@deseos.cloud** (`[SECURITY]`).
 
 <div align="center">
-  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="tel:+908505322200">0850 532 22 00</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
+  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://www.producthunt.com/products/dese-os">Product Hunt</a> · <a href="https://www.g2.com/products/dese-os/reviews">G2</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="tel:+908505322200">0850 532 22 00</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
 </div>
