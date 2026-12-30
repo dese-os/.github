@@ -73,7 +73,24 @@ DESE OS is backed by global cloud, real-time voice, AI, search, and observabilit
 | **Real-Time Voice & Comms** | LiveKit · Cartesia · Deepgram |
 | **AI, Search & Data** | Google AI · Microsoft Azure · MongoDB & Voyage AI · Algolia |
 | **Observability & Analytics** | Sentry · Amplitude · Mixpanel · Arize |
-| **Automation & Collaboration** | Composio · Miro |
+| **Customer Support & Automation** | Zendesk for Startups · Composio |
+
+---
+
+### Open-Source Engineering — [`dese-os/mcp-pii-airlock`](https://github.com/dese-os/mcp-pii-airlock)
+
+[![CI](https://github.com/dese-os/mcp-pii-airlock/actions/workflows/ci.yml/badge.svg)](https://github.com/dese-os/mcp-pii-airlock/actions/workflows/ci.yml) [![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-1D4ED8?style=flat-square)](https://github.com/dese-os/mcp-pii-airlock/blob/main/LICENSE-MIT) [![Safety](https://img.shields.io/badge/%23!%5Bforbid(unsafe__code)%5D-enforced-047857?style=flat-square)](https://github.com/dese-os/mcp-pii-airlock/blob/main/src/lib.rs)
+
+We open-sourced the deterministic PII & credential inspection core extracted from **DESE-Harness** (`#![forbid(unsafe_code)]`, dual-licensed `MIT OR Apache-2.0`):
+- **Checksum-Verified Redaction:** ISO 13616 `MOD-97` IBANs, `Luhn` payment cards, Turkish National ID (`TCKN`) dual-modulus validation, JWTs, PEM keys, and cloud API tokens—zero false positives on UUIDs or source code.
+- **Fail-Closed MCP Guardrails & Tamper-Evident Audit:** Glob-based `denied_tools` policies plus an append-only `SHA-256` hash-chained JSONL audit log with a standalone CLI (`scrub` & `verify-chain`).
+
+---
+
+### Spatial Computing & Workforce Academy (`DESE XR & Akademi`)
+
+- **3D WebXR, VR (Meta Quest 3S) & Apple `.USDZ` AR:** Real-time browser and headset walkthroughs bridging live spatial configurations directly into 6-step CRM quotes.
+- **Workforce Training & QR Field Coaching:** Interactive equipment simulations (`Havuzcu Simülasyonu`) and QR machine-room micro-lessons that cut onboarding time for field technicians without exposing internal costs.
 
 ---
 
@@ -104,7 +121,8 @@ flowchart LR
 | --- | --- | --- |
 | **DESE OS Platform** | Full multi-tenant SaaS core — CRM, ERP, finance/e-Invoice, inventory & RFQ, omnichannel comms, customer portal, field ops | Rust, SQLx, PostgreSQL 17 (RLS), Next.js, TypeScript |
 | **DESE Harness** | Deterministic policy & budget shield, multi-provider AI orchestration, MCP runtime | Rust, TypeScript, MCP |
-| **DESE Mobile Suite** | Official Google Play Android apps ([DESE OS Saha](https://play.google.com/store/apps/details?id=com.deseos.saha) · [DESE OS Client Portal](https://play.google.com/store/apps/details?id=com.deseos.portal) live on Play; DESE OS CRM in final review / Web & PWA live) | Kotlin, Android SDK |
+| **DESE Mobile Suite** | Official Google Play Android apps ([DESE OS CRM](https://play.google.com/store/apps/details?id=com.deseos.crm) · [DESE OS Saha](https://play.google.com/store/apps/details?id=com.deseos.saha) · [DESE OS Client Portal](https://play.google.com/store/apps/details?id=com.deseos.portal) — 3/3 live on Google Play + Web & PWA) | Kotlin, Android SDK |
+| **DESE XR & Academy** | Interactive 3D WebXR showroom, Meta Quest 3S VR (`DESE XR`), Apple `.USDZ` AR & QR workforce training | WebXR, Three.js, Quest 3S |
 | **DESE Brain** | Institutional memory graph, architectural decisions, runbooks & verification trails | Local-First Knowledge Engine |
 
 ---
@@ -116,5 +134,5 @@ flowchart LR
 - **Security & Responsible Disclosure:** Production repositories are maintained privately. See our [Security Policy](https://github.com/dese-os/.github/blob/main/SECURITY.md) or email **info@deseos.cloud** (`[SECURITY]`).
 
 <div align="center">
-  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://www.producthunt.com/products/dese-os">Product Hunt</a> · <a href="https://www.g2.com/products/dese-os/reviews">G2</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="tel:+908505322200">0850 532 22 00</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
+  <sub><a href="https://dese.com.tr/">DESE Technology Engineering</a> · Founded by <a href="https://github.com/tlgselvi">Tolga Selvi</a> · <a href="https://github.com/dese-os/mcp-pii-airlock">Open-Source (mcp-pii-airlock)</a> · <a href="https://www.linkedin.com/company/dese-os/">LinkedIn</a> · <a href="https://www.youtube.com/@deseoscloud">YouTube</a> · <a href="https://x.com/deseoscloud">X</a> · <a href="https://www.facebook.com/profile.php?id=61598077972237">Facebook</a> · <a href="https://www.crunchbase.com/organization/dese-os">Crunchbase</a> · <a href="https://www.producthunt.com/products/dese-os">Product Hunt</a> · <a href="https://www.g2.com/products/dese-os/reviews">G2</a> · <a href="https://peerpush.com/p/dese-os">PeerPush</a> · <a href="https://deseos.cloud">deseos.cloud</a> · <a href="tel:+908505322200">0850 532 22 00</a> · <a href="mailto:merhaba@deseos.cloud">merhaba@deseos.cloud</a></sub>
 </div>
